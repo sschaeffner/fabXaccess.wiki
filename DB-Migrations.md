@@ -6,5 +6,5 @@ ALTER TABLE qualifications ADD colour character varying(8) NOT NULL DEFAULT '#FF
 
 Devices.backupBackendUrl
 ```
-ALTER TABLE devices ADD backupBackendUrl character varying(256) NOT NULL DEFAULT '';
+ALTER TABLE devices ADD "backupBackendUrl" character varying(256) NOT NULL DEFAULT '';
 ```
